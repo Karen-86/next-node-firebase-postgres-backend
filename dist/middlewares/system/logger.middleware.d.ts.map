@@ -1,0 +1,1 @@
+{"version":3,"file":"logger.middleware.d.ts","sourceRoot":"","sources":["../../../src/middlewares/system/logger.middleware.ts"],"names":[],"mappings":"AACA,OAAO,KAAK,EAAE,OAAO,EAAE,QAAQ,EAAE,YAAY,EAAE,MAAM,SAAS,CAAC;AAE/D,QAAA,MAAM,MAAM,QAAS,OAAO,OAAO,QAAQ,QAAQ,YAAY,SAW9D,CAAC;eAEa,MAAM"}

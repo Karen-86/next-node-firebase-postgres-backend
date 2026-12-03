@@ -1,0 +1,1 @@
+{"version":3,"file":"isOwner.middleware.d.ts","sourceRoot":"","sources":["../../../src/middlewares/authorization/isOwner.middleware.ts"],"names":[],"mappings":"AACA,OAAO,KAAK,EAAE,OAAO,EAAE,QAAQ,EAAE,YAAY,EAAE,MAAM,SAAS,CAAC;AAE/D,QAAA,MAAM,OAAO,QAAe,OAAO,OAAO,QAAQ,QAAQ,YAAY,kBASrE,CAAC;eAEa,OAAO"}

@@ -2,7 +2,7 @@ import createError from "#root/lib/utils/createError.js";
 import asyncHandler from "#root/lib/utils/asyncHandler.js";
 import { prisma } from "#root/lib/prisma.js";
 import { BlogStatus, Prisma } from "#root/generated/prisma/client.js";
-import type { CreateBlogInput } from "#root/modules/v1/blogs/blogs.types.ts";
+import type { CreateBlogInput } from "#root/modules/v1/blogs/blogs.types.js";
 import { slugify } from "#root/lib/utils/formatters.js";
 
 // @GET: /blogs | middlewares: -
