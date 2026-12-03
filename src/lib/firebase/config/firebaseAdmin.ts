@@ -15,7 +15,7 @@
 // export const adminAuth = admin.auth();
 
 import { initializeApp, cert, getApps } from "firebase-admin/app";
-import { getFirestore } from "firebase-admin/firestore";
+// import { getFirestore } from "firebase-admin/firestore";
 import { getAuth } from "firebase-admin/auth";
 
 const { FIREBASE_PROJECT_ID, FIREBASE_CLIENT_EMAIL, FIREBASE_PRIVATE_KEY } = process.env;
@@ -34,5 +34,5 @@ if (!getApps().length) {
   });
 }
 
-export const db = getFirestore();
+// export const db = getFirestore();
 export const adminAuth = getAuth();

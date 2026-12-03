@@ -1,5 +1,3 @@
-import admin from "firebase-admin";
-import { db } from "#root/lib/firebase/config/firebaseAdmin.js";
 import createError from "#root/lib/utils/createError.js";
 import asyncHandler from "#root/lib/utils/asyncHandler.js";
 import { prisma } from "#root/lib/prisma.js";

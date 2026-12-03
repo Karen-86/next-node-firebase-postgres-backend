@@ -1,5 +1,5 @@
 import admin from "firebase-admin";
-import { db, adminAuth } from "#root/lib/firebase/config/firebaseAdmin.js";
+import {  adminAuth } from "#root/lib/firebase/config/firebaseAdmin.js";
 import asyncHandler from "#root/lib/utils/asyncHandler.js";
 import express, { type Request, type Response, type NextFunction } from "express";
 import { prisma } from "#root/lib/prisma.js";
