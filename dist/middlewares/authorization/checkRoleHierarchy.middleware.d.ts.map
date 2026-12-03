@@ -1,1 +1,0 @@
-{"version":3,"file":"checkRoleHierarchy.middleware.d.ts","sourceRoot":"","sources":["../../../src/middlewares/authorization/checkRoleHierarchy.middleware.ts"],"names":[],"mappings":"AACA,OAAO,KAAK,EAAE,OAAO,EAAE,QAAQ,EAAE,YAAY,EAAE,MAAM,SAAS,CAAC;AAc/D,QAAA,MAAM,kBAAkB;;;;;;;;;YAEhB,OAAO,OAAO,QAAQ,QAAQ,YAAY,SAuB/C,CAAC;eAEW,kBAAkB"}
