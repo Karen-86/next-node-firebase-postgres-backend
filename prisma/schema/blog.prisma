@@ -1,0 +1,31 @@
+enum BlogStatus {
+  DRAFT
+  PUBLISHED
+  SCHEDULED
+  ARCHIVED
+  DELETED
+}
+
+model Blog {
+  id          String     @id @default(uuid())
+  title       String     @unique
+  description String?
+  content     String?
+  slug        String     @unique
+  status      BlogStatus @default(DRAFT)
+  images      Json       @default("[]")
+
+  // SEO metadata
+  metaTitle       String?
+  metaDescription String?
+
+  // Relations
+  authorId String? @db.Uuid
+  author   User?   @relation(fields: [authorId], references: [id],  onDelete: SetNull)
+
+  // Dates
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @db.Timestamptz(3)
+
+  @@index([createdAt])
+}
