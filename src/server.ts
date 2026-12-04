@@ -5,9 +5,8 @@ import "dotenv/config";
 import error from "#root/middlewares/system/error.middleware.js";
 import notFound from "#root/middlewares/system/notFound.middleware.js";
 import cors from "cors";
-import routes from '#root/routes/index.js'
+import routes from "#root/routes/index.js";
 import logger from "#root/middlewares/system/logger.middleware.js";
-
 
 // import { fileURLToPath } from "url";
 // import { dirname, join } from "path";
@@ -26,18 +25,30 @@ app.use(
   }),
 );
 
+// Health check
+app.get("/health", (_req, res) => {
+  res.status(200).json({
+    status: "ok",
+    message: "Server is running",
+  });
+});
+
 app.use(express.json({ limit: "10mb" }));
 // app.use(express.urlencoded({extended:true, limit: '2mb'}))
 // app.use(cookieParser());
 // app.use("/public-route", express.static(join(__dirname, "public")));
 
-app.use(logger)
-app.use("/api/v1", routes)
+app.use(logger);
 
+// Root
 app.get("/", (req, res) => {
-  res.send("Hello World");
+ res.send("Welcome to My API")
 });
 
+// API routes
+app.use("/api/v1", routes);
+
+// Error handlers
 app.use(error);
 app.use(notFound);
 

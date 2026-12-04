@@ -5,7 +5,7 @@
   "main": "index.js",
   "type": "module",
   "imports": {
-    "#root/*": "./dist/*"
+    "#root/*": "./src/*"
   },
   "scripts": {
     "build": "prisma generate && tsc",
